@@ -1,0 +1,33 @@
+Case 8: Mobile Money Charges,
+Version B
+Group: D-G08
+Problem Analyst: Nassiwa Mellisa
+
+CLIENT RULE
+Send-money fee by amount band, with a separate, higher 
+band table for sending to another network.
+
+INPUT
+1. Amount to send in UGX
+2. Network code; 1 = same network, 2 = other network
+
+PROCESS
+1. Check amount is greater than 0.
+2. Check network code is 1 or 2.
+3. If input is wrong, show error and stop.
+4. If code is 1, use same-network fee table.
+5. If code is 2, use other-network higher fee table.
+6. Find amount band and get fee.
+7. Total deducted = amount + fee.
+
+OUTPUT
+Receipt showing:
+1. Amount sent
+2. Network type
+3. Fee charged
+4. Total deducted
+
+FEE TABLES
+To be filled from test-data sheet:
+Same-network bands and fees:
+Other-network bands and fees:
