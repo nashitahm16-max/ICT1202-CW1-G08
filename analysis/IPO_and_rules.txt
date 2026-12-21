@@ -27,7 +27,12 @@ Receipt showing:
 3. Fee charged
 4. Total deducted
 
-FEE TABLES
-To be filled from test-data sheet:
-Same-network bands and fees:
-Other-network bands and fees:
+FEE TABLE
+500 - 5000: Same 300, Other 800
+5001 - 50000: Same 700, Other 1500
+50001 - 250000: Same 1200, Other 2500
+250001 - 1000000: Same 2000, Other 4000
+
+RULES
+Amount must be 500 to 1000000, else Invalid amount.
+Network must be 1 or 2, else Invalid network choice.
