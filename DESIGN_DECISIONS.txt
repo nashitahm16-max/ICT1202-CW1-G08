@@ -1,0 +1,11 @@
+ICT1202 COURSEWORK ONE
+GROUP 08
+
+DESIGN DECISION LOG
+
+This document records the design
+decisions made by Group 08 and the
+reasons behind each decision.
+
+The final decisions will be documented
+as the program design is completed.
