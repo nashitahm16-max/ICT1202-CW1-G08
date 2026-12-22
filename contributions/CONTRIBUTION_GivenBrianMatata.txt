@@ -1,0 +1,9 @@
+Name: GIVEN BRIAN MATATA
+Reg. number: VU-BSF-2607-0120-DAY
+Role: Pseudocode writer
+What I produced:
+* Base pseudocode for Case 8, Version B - Mobile Money Charges (design/pseudocode.txt) using course keywords (START, INPUT, IF ... ELSE ... END IF, OUTPUT, END) and INTEGER variables for whole UGX amounts
+* Named constants for all 8 inclusive band limits (BAND1_MIN to BAND4_MAX), both network codes (SAME_NETWORK, OTHER_NETWORK), and all 8 fee rates (SAME1 to SAME4, OTHER1 to OTHER4)
+* Input prompts in order (amount then network), range and network code rejection checks without printing a slip, fee-band selection, total calculation, and core receipt output (Amount to send, Send fee, Total paid by sender)
+My main commits (short commit IDs):
+* 269e9d3 Add base pseudocode for Case 8 Version B
