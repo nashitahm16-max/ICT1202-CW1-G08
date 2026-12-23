@@ -2,6 +2,7 @@ Case 8: Mobile Money Charges,
 Version B
 Group: D-G08
 Problem Analyst: Nassiwa Mellisa
+Additional analyst: Namiiro Charlotte Tendo
 
 CLIENT RULE
 Send-money fee by amount band, with a separate, higher 
@@ -36,3 +37,67 @@ FEE TABLE
 RULES
 Amount must be 500 to 1000000, else Invalid amount.
 Network must be 1 or 2, else Invalid network choice.
+
+## ADDITIONAL SYSTEM ANALYSIS
+
+### 1. Functional Requirements
+
+The mobile money charges system should:
+
+1. Accept the transaction amount entered by the user.
+2. Accept the network code selected by the user.
+3. Validate the transaction amount.
+4. Validate the selected network code.
+5. Identify the correct transaction amount band.
+6. Calculate the applicable transaction fee.
+7. Display the transaction fee and total amount deducted.
+8. Display an error message when invalid information is entered.
+
+### 2. Non-Functional Requirements
+
+1. **Usability:** The system should be easy to understand and operate.
+2. **Accuracy:** The system should calculate transaction fees correctly.
+3. **Reliability:** The system should produce consistent results for valid inputs.
+4. **Efficiency:** The system should calculate charges without unnecessary delays.
+5. **Maintainability:** The fee structure should be easy to update when charges change.
+
+### 3. Input Validation Analysis
+
+The system must check the following conditions before performing calculations:
+
+- The transaction amount must not be below UGX 500.
+- The transaction amount must not exceed UGX 1,000,000.
+- The network code must be either 1 or 2.
+- Invalid information must produce an appropriate error message.
+- Calculations should only proceed when all inputs are valid.
+
+### 4. Expected System Outputs
+
+For valid transactions, the system should display:
+
+1. Transaction amount.
+2. Selected network.
+3. Applicable transaction fee.
+4. Total amount deducted.
+
+For invalid transactions, the system should display an appropriate error message explaining the problem.
+
+### 5. Boundary Value Analysis
+
+| Test amount | Expected result |
+|---|---|
+| UGX 499 | Invalid amount |
+| UGX 500 | Valid amount |
+| UGX 5,000 | Valid amount |
+| UGX 1,000,000 | Valid amount |
+| UGX 1,000,001 | Invalid amount |
+
+Network validation:
+
+- Network code 1: Valid.
+- Network code 2: Valid.
+- Any other network code: Invalid.
+
+### 6. Analysis Conclusion
+
+The analysis establishes the inputs, processing requirements, validation rules and expected outputs of the mobile money charges system. It provides a clear foundation for designing and implementing a system that calculates transaction charges accurately and handles invalid user inputs appropriately.
