@@ -1,0 +1,8 @@
+Name: Jackson Milla Alison 
+Reg. number: VU-BCS-2607-3889-DAY
+Role: Coder 
+What I produced:
+- I edited the first code (I added named constants for the amount band, named constants for network codes, named constants for fees "same network", named constants for fees "other network")
+- I also added dynamic time receipt reference based on current time. 
+My main commit 
+- 85d3266 I edited the first code and added dynamic time receipt reference. 
