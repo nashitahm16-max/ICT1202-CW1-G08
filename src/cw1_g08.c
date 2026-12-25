@@ -5,6 +5,7 @@
  */
 
 #include <stdio.h>
+#include <string.h> // Needed for strcmp
 #include <time.h> // Needed for dynamic receipt reference 
 
 int main()
@@ -39,6 +40,7 @@ int main()
     char networkLabel[20];
     char bandLabel[40];
     char receiptRef[20]; // For dynamic receipt reference 
+    char networkInput[20]; // Read network as text
     
     /* Generate dynamic receipt reference */
     time_t now = time(NULL);
@@ -67,6 +69,7 @@ int main()
     }
 
     /* Check amount range */
+    while (getchar() != '\n'); // Clear leftover characters 
     if (amount < BAND1_MIN || amount > BAND4_MAX) 
 	{
         printf("REJECTED: Amount outside permitted range.\n");
@@ -79,22 +82,27 @@ int main()
     printf("Enter receiving network:\n");
     printf("1 = Same network\n");
     printf("2 = Other network\n");
-    if (scanf("%d", &network) != 1) 
+    if (scanf("%19s", networkInput) != 1) 
 	{
         printf("REJECTED: Invalid receiving network.\n");
         printf("Enter a whole number, either 1 or 2.\n");
         printf("No slip is printed.\n");
         return 0;
     }
-
-    /* Check network value */
-    if (network != SAME_NETWORK && network != OTHER_NETWORK) 
-	{
-        printf("REJECTED: Invalid receiving network.\n");
-        printf("Enter 1 for Same network or 2 for Other network.\n");
-        printf("No slip is printed.\n");
-        return 0;
-    }
+    
+    /* Only accept exactly "1" or "2" */
+    if (strcmp(networkInput, "1") == 0) {
+    	network = SAME_NETWORK;
+	}
+	else if (strcmp(networkInput, "2") == 0){
+		network = OTHER_NETWORK;
+	}
+	else {
+		printf("REJECTED: Invalid receiving network.\n");
+		printf("Enter 1 for Same network or 2 for Other network.\n");
+		printf("No slip is printed.\n");
+		return 0;
+	}
 
     /* Set network label */
     if (network == SAME_NETWORK) 
