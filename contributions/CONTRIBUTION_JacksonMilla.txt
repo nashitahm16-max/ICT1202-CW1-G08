@@ -4,5 +4,8 @@ Role: Coder
 What I produced:
 - I edited the first code (I added named constants for the amount band, named constants for network codes, named constants for fees "same network", named constants for fees "other network")
 - I also added dynamic time receipt reference based on current time. 
+- I added string.h needed for strcmp to only accept exactly 1 or 2 because before our code was reading 1.5 or 2.5 when choosing network for sending. 
 My main commit 
 - 85d3266 I edited the first code and added dynamic time receipt reference. 
+- 8e06e84 Add string.h needed for strcmp to only accept exactly 1 or 2. 
+- 590efc5 Add the updated final of the cw1_g08.
