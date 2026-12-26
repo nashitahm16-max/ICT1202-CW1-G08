@@ -45,7 +45,7 @@ int main()
     /* Generate dynamic receipt reference */
     time_t now = time(NULL);
     struct tm *t = localtime(&now);
-    sprintf(receiptRef, "MMG08-%02d%02d%02d", t->tm_hour, t->tm_min, t->tm_sec);
+    sprintf(receiptRef, "MMG08-%02d%02d%02d", t->tm_hour, t->tm_min, t->tm_sec); // Example result: "MMG08-185644" (based on current time)
     
 
     /* Program header */
@@ -69,7 +69,6 @@ int main()
     }
 
     /* Check amount range */
-    while (getchar() != '\n'); // Clear leftover characters 
     if (amount < BAND1_MIN || amount > BAND4_MAX) 
 	{
         printf("REJECTED: Amount outside permitted range.\n");
