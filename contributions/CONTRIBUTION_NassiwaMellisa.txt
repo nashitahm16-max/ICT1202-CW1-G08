@@ -1,0 +1,12 @@
+Name:            Nassiwa Mellisa
+Reg. number:     VU-BBC-2607-0806-DAY
+Role:            Problem analyst
+What l produced: 
+         - The input-Process-Output and rules for Case 8 Version B(analysis/IPO_and_rules.txt)
+         - The fee table in the IPO
+         - Updated README with Case 8
+         - Charlotte later added the additional system analysis section
+My main commits(short commit IDs):
+         3b193ac  Mellisa: add IPO and rules draft
+         9a70885  Add fee table to IPO
+         7621070  Update README with Case 8
