@@ -9,3 +9,4 @@ My main commit
 - 85d3266 I edited the first code and added dynamic time receipt reference. 
 - 8e06e84 Add string.h needed for strcmp to only accept exactly 1 or 2. 
 - 590efc5 Add the updated final of the cw1_g08.
+- 5403ddc Add final codes for Version B
