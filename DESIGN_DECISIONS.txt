@@ -1,11 +1,36 @@
-ICT1202 COURSEWORK ONE
-GROUP 08
-
+ICT 1202 COURSEWORK ONE - GROUP 08
 DESIGN DECISION LOG
 
-This document records the design
-decisions made by Group 08 and the
-reasons behind each decision.
+1. Named constants for limits, network codes and fees
+   Reason: the values have clear names and a fee can be changed in one place.
 
-The final decisions will be documented
-as the program design is completed.
+2. Whole numbers (int) for money
+   Reason: the amounts and fees in the case are whole shillings.
+
+3. Inclusive bands, joined with no gaps (5,000 / 5,001 and so on)
+   Reason: every valid amount belongs to exactly one band.
+
+4. Validate the amount before asking for the network
+   Reason: the user is told about a wrong amount immediately.
+
+5. Read the amount with scanf("%d%c") and require Enter straight after it
+   Reason: letters, decimals and commas are rejected.
+
+6. Read the network as text and compare it with strcmp
+   Reason: reading it as a number let values such as 1.5 or 2.5 through.
+
+7. Stop after invalid input, with no slip
+   Reason: no charge is calculated from wrong data.
+
+8. if / else if chain for the band, conditional operator for the network
+   Reason: each band is written once, with both of its fees together.
+
+9. Receipt reference built from the current time (MMG08-HHMMSS)
+   Reason: it changes between transactions, unlike the fixed MMG08-001 in
+   the pseudocode. It is not guaranteed to be unique.
+
+DIFFERENCES BETWEEN DESIGN AND CODE
+- Pseudocode has a fixed receipt reference; the code uses the time.
+- Pseudocode and flowchart check the network as an integer; the code
+  compares text.
+- Pseudocode prints group "8"; the code prints "D-G08".
