@@ -60,14 +60,16 @@ int main()
 
     /* Request amount */
     printf("Enter amount to send (500 - 1000000 UGX): ");
-    if (scanf("%d", &amount) != 1) 
+    
+    char extra;
+    if (scanf("%d%c", &amount, &extra) != 2 || extra != '\n') 
 	{
         printf("REJECTED: Invalid amount to send.\n");
         printf("Enter a whole number without letters or decimals.\n");
         printf("No slip is printed.\n");
         return 0;
     }
-
+    
     /* Check amount range */
     if (amount < BAND1_MIN || amount > BAND4_MAX) 
 	{
