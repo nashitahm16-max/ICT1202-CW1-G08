@@ -1,0 +1,27 @@
+Name: Nakintu Nashitah Mariam
+
+Reg. number: VU-BSF-2607-0304-DAY
+
+Role: Group Leader & Repository Manager
+
+What I produced:
+
+* Created and set up the group’s GitHub repository.
+* Established the required project folder structure.
+* Invited group members as collaborators and managed repository access.
+* Coordinated task allocation and monitored group progress.
+* Created the initial cw1_g08.c source file.
+* Created the initial pseudocode.txt file.
+* Added the flowchart.pdf file.
+* Added row0.png as test evidence.
+* Created the initial README.txt for project documentation.
+* Created DESIGN_DECISIONS.txt to document the group’s design decisions.
+
+My main commits (short commit IDs):
+
+6b49f27 – Create cw1_g08.c
+3256c81 – Create Pseudocode.txt
+5ef220a – Create flowchart.pdf
+c611bb3 – Create row0.png
+205a907 – Add initial README.txt for project documentation
+8a88473 – Add design decision log for Group 08
