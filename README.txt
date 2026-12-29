@@ -1,4 +1,4 @@
-ICT 1202 COURSEWORK ONE
+ICT 1202-CW1-G08
 
 GROUP NUMBER: 08 (D-G08)
 CASE: Case 8 - Mobile Money Charges
@@ -22,19 +22,38 @@ GROUP MEMBERS
 
 3. Name: Given Brian Matata
    Registration Number: VU-BSF-2607-0120-DAY
-   Role: Pseudocode Writer
+   Role: Pseudo code Writer
 
 4. Name: Jackson Milla Alison
    Registration Number: VU-BCS-2607-3889-DAY
    Role: Coder
 
 5. Name: Namiiro Charlotte Tendo
-   Registration Number: [add]
+   Registration Number: VU-BSF-2607-1011-DAY
+   Role: Analyst
    Role: Additional Analyst
 
 6. Name: Matsiko Derick
    Registration Number: VU-BSF-2607-2810-DAY
    Role: Documentation
+
+7. Name: Mutagubya Keith
+   Registration Number: VU-DIT-2607-2043-DAY
+   Role:
+
+8. Name: Kiggundu Charles Ryan
+   Registration Number: VU-BSF-2607-2088-DAY
+   Role:
+
+9. Name: Omunyongor Emmanuel
+   Registration Number: VU-BSF-2607-0843-DAY
+   Role: Pseudo code Writer
+
+10. Name: Parvin Nakirya
+   Registration Number: VU-BSF-2607-5239-DAY
+   Role:
+
+
 
 [Add any other members.]
 
@@ -61,8 +80,8 @@ From the project folder:
     .\cw1_g08.exe
 
   Linux or macOS:
-    gcc src/cw1_g08.c -o cw1_g08
-    ./cw1_g08
+    Gcc src/cw1_g08.c -o cw1_g08
+    . /cw1_g08
 
 In Code::Blocks: open src/cw1_g08.c, then choose Build and run (F9).
 
@@ -85,3 +104,4 @@ KNOWN LIMITATIONS
 See tests/TEST_RECORD.txt for details.
 
 GROUP LEADER: Nakintu Nashitah Mariam
+
