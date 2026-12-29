@@ -32,7 +32,11 @@ GROUP MEMBERS
    Registration Number: [add]
    Role: Additional Analyst
 
-[Add the testers, documenters and any other members.]
+6. Name: Matsiko Derick
+   Registration Number: VU-BSF-2607-2810-DAY
+   Role: Documentation
+
+[Add any other members.]
 
 PROGRAM DESCRIPTION
 The program reads an amount to send (UGX 500 to 1,000,000) and the
