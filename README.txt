@@ -1,39 +1,83 @@
-ICT1202 COURSEWORK ONE
+ICT 1202 COURSEWORK ONE
 
-GROUP NUMBER: 08
-
-CASE: Case 8 – Mobile Money Charges
+GROUP NUMBER: 08 (D-G08)
+CASE: Case 8 - Mobile Money Charges
 VERSION: B
 
 GITHUB REPOSITORY:
 https://github.com/nashitahm16-max/ICT1202-CW1-G08
 
-FINAL TAG: To be added after final submission preparation.
-FINAL COMMIT ID: To be added.
+FINAL TAG: [add after tagging]
+FINAL COMMIT ID: [add after final commit]
 
-GROUP MEMBERS:
+GROUP MEMBERS
 
-1. Name:
-    Registration Number:
-    Role:
-2. Name:
-    Registration Number:
-    Role:
+1. Name: Nakintu Nashitah Mariam
+   Registration Number: VU-BSF-2607-0304-DAY
+   Role: Group Leader and Repository Manager
 
-[Add all group members.]
+2. Name: Nassiwa Mellisa
+   Registration Number: VU-BBC-2607-0806-DAY
+   Role: Problem Analyst
+
+3. Name: Given Brian Matata
+   Registration Number: VU-BSF-2607-0120-DAY
+   Role: Pseudocode Writer
+
+4. Name: Jackson Milla Alison
+   Registration Number: VU-BCS-2607-3889-DAY
+   Role: Coder
+
+5. Name: Namiiro Charlotte Tendo
+   Registration Number: [add]
+   Role: Additional Analyst
+
+[Add the testers, documenters and any other members.]
+
+PROGRAM DESCRIPTION
+The program reads an amount to send (UGX 500 to 1,000,000) and the
+receiving network, finds the send fee from the band table, and prints a
+receipt showing the total paid by the sender.
+
+FEE TABLE (UGX)
+Amount band             Same network    Other network
+500 - 5,000                      300              800
+5,001 - 50,000                   700            1,500
+50,001 - 250,000               1,200            2,500
+250,001 - 1,000,000            2,000            4,000
 
 PROGRAMMING LANGUAGE: C
-
 COMPILER: GCC
 
-HOW TO COMPILE AND RUN:
-To be completed after the final program is developed and tested.
+HOW TO COMPILE AND RUN
+From the project folder:
 
-FILE STRUCTURE:
-src/ – Source code
-analysis/ – Problem analysis
-design/ – Pseudocode and flowchart
-tests/ – Testing screenshots
-contributions/ – Individual contribution statements
+  Windows:
+    gcc src/cw1_g08.c -o cw1_g08.exe
+    .\cw1_g08.exe
 
-GROUP LEADER: Nashitah Mariam
+  Linux or macOS:
+    gcc src/cw1_g08.c -o cw1_g08
+    ./cw1_g08
+
+In Code::Blocks: open src/cw1_g08.c, then choose Build and run (F9).
+
+HOW TO USE
+1. Type the amount as a whole number, without commas, and press Enter.
+2. Type 1 (same network) or 2 (other network) and press Enter.
+Invalid input prints a REJECTED message and no slip.
+
+FILE STRUCTURE
+src/            Source code (cw1_g08.c)
+analysis/       Input, process, output and rules
+design/         Pseudocode and flowchart (flowchart_final.pdf)
+tests/          Test record and screenshots
+contributions/  Individual contribution statements
+
+KNOWN LIMITATIONS
+- A very large number such as 4294967796 can be wrongly accepted as 500.
+- Network input "1 2" is accepted as 1.
+- The receipt reference uses the time only, so it can repeat on another day.
+See tests/TEST_RECORD.txt for details.
+
+GROUP LEADER: Nakintu Nashitah Mariam
