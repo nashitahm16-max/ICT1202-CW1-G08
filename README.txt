@@ -7,8 +7,9 @@ VERSION: B
 GITHUB REPOSITORY:
 https://github.com/nashitahm16-max/ICT1202-CW1-G08
 
-FINAL TAG: [add after tagging]
-FINAL COMMIT ID: [add after final commit]
+FINAL TAG: [v1.0]
+FINAL COMMIT ID: [d70fd9478badf6476e61cf089535dbab09eb8361
+]
 
 GROUP MEMBERS
 
@@ -39,11 +40,11 @@ GROUP MEMBERS
 
 7. Name: Mutagubya Keith
    Registration Number: VU-DIT-2607-2043-DAY
-   Role:
+   Role: Additional analyst
 
 8. Name: Kiggundu Charles Ryan
    Registration Number: VU-BSF-2607-2088-DAY
-   Role:
+   Role: Additonal designer
 
 9. Name: Omunyongor Emmanuel
    Registration Number: VU-BSF-2607-0843-DAY
@@ -51,11 +52,13 @@ GROUP MEMBERS
 
 10. Name: Parvin Nakirya
    Registration Number: VU-BSF-2607-5239-DAY
-   Role: Flowchart designer
+   Role: Additional problem analyst
+11. Name: Isabirye Trevor Junade
+   Registration Number: VU-BSF-2607-3785-DAY
+   Role: Tester
 
 
 
-[Add any other members.]
 
 PROGRAM DESCRIPTION
 The program reads an amount to send (UGX 500 to 1,000,000) and the
@@ -80,8 +83,8 @@ From the project folder:
     .\cw1_g08.exe
 
   Linux or macOS:
-    Gcc src/cw1_g08.c -o cw1_g08
-    . /cw1_g08
+    gcc src/cw1_g08.c -o cw1_g08
+    ./cw1_g08
 
 In Code::Blocks: open src/cw1_g08.c, then choose Build and run (F9).
 
