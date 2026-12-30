@@ -51,7 +51,7 @@ GROUP MEMBERS
 
 10. Name: Parvin Nakirya
    Registration Number: VU-BSF-2607-5239-DAY
-   Role:
+   Role: Flowchart designer
 
 
 
