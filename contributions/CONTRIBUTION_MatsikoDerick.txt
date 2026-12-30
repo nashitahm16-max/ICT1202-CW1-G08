@@ -1,0 +1,13 @@
+Name: Matsiko Derick
+Reg. number: VU-BSF-2607-2810-DAY
+Role: Documentation
+
+What I produced:
+* Updated README.txt (members, fee table, how to compile and run,
+  file structure and known limitations)
+* Updated DESIGN_DECISIONS.txt
+* Put the test record into the repository (tests/TEST_RECORD.txt)
+
+My main commits {f65dcc2, ded8806, 0fb3b20, b83f4cc, 7dab55e}:
+
+
