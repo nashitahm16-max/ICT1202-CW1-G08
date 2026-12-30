@@ -40,11 +40,11 @@ GROUP MEMBERS
 
 7. Name: Mutagubya Keith
    Registration Number: VU-DIT-2607-2043-DAY
-   Role: Additional analyst
+   Role: Flow chart
 
 8. Name: Kiggundu Charles Ryan
    Registration Number: VU-BSF-2607-2088-DAY
-   Role: Additonal designer
+   Role: COder
 
 9. Name: Omunyongor Emmanuel
    Registration Number: VU-BSF-2607-0843-DAY
@@ -52,7 +52,7 @@ GROUP MEMBERS
 
 10. Name: Parvin Nakirya
    Registration Number: VU-BSF-2607-5239-DAY
-   Role: Additional problem analyst
+   Role: Flow chart
 11. Name: Isabirye Trevor Junade
    Registration Number: VU-BSF-2607-3785-DAY
    Role: Tester
