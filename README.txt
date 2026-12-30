@@ -7,7 +7,7 @@ VERSION: B
 GITHUB REPOSITORY:
 https://github.com/nashitahm16-max/ICT1202-CW1-G08
 
-FINAL TAG: [v1.0]
+FINAL TAG: [V1.1 Latest]
 FINAL COMMIT ID: [d70fd9478badf6476e61cf089535dbab09eb8361
 ]
 
