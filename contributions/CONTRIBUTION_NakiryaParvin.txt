@@ -7,3 +7,9 @@ What I produced:
 *Designed the flowchart for the mobile money charges system.
 *Ensured that the flowchart represented the mobile money charges correctly.
 *Participated in reviewing the project work.
+
+My main commits (short commit IDs):
+ad4fee1 - Added completed flowchart_final.pdf to designer folder
+98d67ce - Revise README with updated group member details
+8c3c266 - Add row9 test screenshot for Parvin
+17b9dab - Add Parvin contribution
