@@ -1,0 +1,8 @@
+
+My name is Namiiro Charlotte Tendo, and I was responsible for the analysis section of the group assignment.
+
+My contribution involved analysing the requirements of the mobile money charges system, identifying the inputs, processes and expected outputs (IPO), and outlining the business rules that guide how the system operates.
+
+I also worked on identifying possible errors that users may encounter and explaining how the system should handle invalid inputs to ensure accurate results.
+
+Through this contribution, I helped establish a clear understanding of how the proposed system should function before implementation.
