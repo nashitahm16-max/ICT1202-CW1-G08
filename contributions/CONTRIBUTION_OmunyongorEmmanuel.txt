@@ -1,0 +1,9 @@
+Name: OMUNYONGOR EMMANUEL
+Reg.number:VU-BSF-2607-0843-DAY
+Role: Pseudocode writer
+What I produced;
+ Added whole- number type validation (IS NOT AN INTENGER) ahead of range and network code checks for both amount receiving network in design/pseudocode.txt
+ Added STRING variables(network label,band label and constant RECEIPT_REF"MMG08-001") for three receipt-only extensions without extra INPUT prompts
+ Updated the receipt layuot in design/pseudocode.txt to print Rceipt reference, Receiving network,Band applied
+ MY main commits(short commit IDs)
+d0ee49-.Add integer validation and receipt extensions to pseudocode
